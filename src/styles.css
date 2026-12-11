@@ -93,7 +93,6 @@ em {
   min-height: 680px;
   position: relative;
   color: white;
-  background: url("/hero-freshly.png") 62% 50% / cover no-repeat;
   overflow: hidden;
 }
 .hero-shade {
@@ -747,7 +746,7 @@ em {
 
 /* Supplied Freshly asset integration */
 .hero {
-  background-image: var(--hero-image);
+  background-image: url("./assets/images/photography/hero.webp");
   background-position: 62% 58%;
   background-size: cover;
   background-repeat: no-repeat;
@@ -1615,6 +1614,7 @@ body {
 @media (max-width: 560px) {
   .hero {
     min-height: 580px;
+    background-image: url("./assets/images/photography/hero-mobile.webp");
     background-position: 54% 42%;
   }
   .hero-copy {

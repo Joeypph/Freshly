@@ -45,6 +45,18 @@ export const popcornFlavors = [
 ];
 
 export const locations = [
-  { name: "Filomena Bazar", image: filomenaCard, mapUrl: "https://maps.google.com/?q=Juan+Ruiz+de+Alarcon+9+Cuernavaca" },
-  { name: "Mom’s and Pop’s", image: momsCard, mapUrl: "https://maps.google.com/?q=Pasaje+Comercial+Florencia+Cuernavaca" },
+  {
+    name: "Filomena Bazar",
+    image: filomenaCard,
+    width: 1536,
+    height: 1024,
+    mapUrl: "https://maps.google.com/?q=Juan+Ruiz+de+Alarcon+9+Cuernavaca",
+  },
+  {
+    name: "Mom’s and Pop’s",
+    image: momsCard,
+    width: 1024,
+    height: 682,
+    mapUrl: "https://maps.google.com/?q=Pasaje+Comercial+Florencia+Cuernavaca",
+  },
 ];
