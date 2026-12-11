@@ -31,6 +31,8 @@ export function Locations() {
             >
               <img
                 src={location.image}
+                width={location.width}
+                height={location.height}
                 alt={`Información de ${location.name}`}
               />
               <span>

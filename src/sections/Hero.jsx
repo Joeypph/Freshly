@@ -1,7 +1,6 @@
 import { useLayoutEffect, useRef } from "react";
 import { motion } from "motion/react";
 import { ArrowDown, Wheat } from "lucide-react";
-import { heroPhoto } from "../assets";
 import { reveal, withDelay } from "../constants/animation";
 import { Header } from "../components/Header";
 
@@ -54,7 +53,6 @@ export function Hero() {
       ref={heroRef}
       className="hero"
       id="inicio"
-      style={{ "--hero-image": `url(${heroPhoto})` }}
     >
       <Header />
       <div className="hero-shade" aria-hidden="true" />
